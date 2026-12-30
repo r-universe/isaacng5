@@ -5,5 +5,5 @@
 [submodule "foliodown"]
 	path = foliodown
 	url = https://github.com/isaacng5/quarto-folio
-	branch = v1.4.0
+	branch = v1.4.1
 	subdir = r
