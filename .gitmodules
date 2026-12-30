@@ -1,5 +1,9 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/isaacng5/isaacng5.r-universe.dev
 	branch = HEAD
+[submodule "foliodown"]
+	path = foliodown
+	url = https://github.com/isaacng5/quarto-folio
+	branch = *release
+	subdir = r
