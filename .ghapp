@@ -1,0 +1,10 @@
+{
+  "id": 199326787,
+  "created_at": "2026-12-30T07:54:15.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["quarto-folio", "isaacng5.r-universe.dev"]
+}
